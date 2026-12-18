@@ -1,5 +1,5 @@
 {
-  "gerado_em": "18/12/2026 16:32",
+  "gerado_em": "18/12/2026 19:21",
   "dados": {
     "soja": {
       "indicadores": []
@@ -41,7 +41,15 @@
       "indicadores": []
     },
     "cambio": {
-      "indicadores": []
+      "indicadores": [
+        {
+          "indicador": "Dolar (venda)",
+          "valor": "5.6807",
+          "variacao": "",
+          "unidade": "BRL/USD",
+          "data": "18/12/2026"
+        }
+      ]
     }
   }
 }
