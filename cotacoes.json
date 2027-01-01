@@ -1,5 +1,5 @@
 {
-  "gerado_em": "31/12/2026 21:07",
+  "gerado_em": "01/01/2027 00:59",
   "dados": {
     "soja": {
       "indicadores": []
@@ -43,7 +43,7 @@
     "cambio": {
       "indicadores": [
         {
-          "indicador": "Dolar (venda)",
+          "indicador": "Dolar (venda) (31/12/2026)",
           "valor": "5.6768",
           "variacao": "",
           "unidade": "BRL/USD",
